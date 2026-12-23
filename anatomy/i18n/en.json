@@ -7,35 +7,35 @@
   "company": "NoSky Studios Ltd",
   "rc": "RC 7631695",
   "country": "Nigeria",
-  "effectiveDate": "23 October 2026",
-  "version": "1.1",
+  "effectiveDate": "22 December 2026",
+  "version": "2.0",
   "privacyEmail": "privacy@noskystudios.ng",
   "supportEmail": "appstore@noskystudios.ng",
   "convenienceNote": ""
  },
  "ui": {
   "privacyLink": "Privacy Policy",
-  "termsLink": "Terms of Service",
+  "termsLink": "Terms of Use",
   "languageLabel": "Language",
   "lastUpdated": "Last updated",
-  "effectiveLabel": "Effective",
+  "effectiveLabel": "Last updated",
   "versionLabel": "Version",
   "backToTop": "Back to top",
   "readPrivacy": "Read the Privacy Policy",
-  "readTerms": "Read the Terms of Service",
+  "readTerms": "Read the Terms of Use",
   "onThisPage": "On this page"
  },
  "privacy": {
   "title": "Privacy Policy",
-  "subtitle": "Anatomy listens to music so you can understand it. This policy explains, plainly, what happens to what it hears — and why your audio stays on your device.",
+  "subtitle": "Anatomy is an audiophile music player and audio analysis app for iOS and iPadOS. This policy explains plainly why your music and data stay on your device — with zero analytics, zero tracking, and no accounts.",
   "sections": [
    {
     "id": "summary",
     "h": "The short version",
     "body": [
-     "Anatomy is a music analysis app made by NoSky Studios Ltd. It listens to music — live through the microphone or from a file you import — names it, and helps you understand and play with it.",
-     "We do not have accounts. We do not ask you to sign in. We do not run analytics, advertising, or tracking of any kind. Your recordings, imported songs, and everything Anatomy works out about them are stored on your device and are never sent to us.",
-     "All musical analysis happens on your device. The rest of this policy explains the few places data does move — always for a feature you used, and never to a server we control."
+     "Anatomy is an iOS and iPadOS audiophile music player and audio analysis app published by NoSky Studios Ltd. It plays and analyses local audio files, integrates with your Apple Music library, and connects to self-hosted music servers such as Navidrome and Jellyfin.",
+     "We do not collect your personal data. Anatomy has no accounts, no sign-in, no third-party analytics, no session recording, no advertising, and no tracking of any kind. Your audio files, music recordings, and analysis results stay on your device and are never uploaded to us.",
+     "All musical analysis happens on your device. The rest of this policy explains the limited, feature-driven network requests Anatomy makes (such as Apple services or a self-hosted server you choose to connect) — always at your direction, and never to a server we control."
     ]
    },
    {
@@ -43,173 +43,154 @@
     "h": "Who we are",
     "body": [
      "Anatomy is published by NoSky Studios Ltd (RC 7631695), a company registered in Nigeria (\"NoSky Studios\", \"we\", \"us\", or \"our\").",
-     "This Privacy Policy applies to the Anatomy iOS app, its widgets, and its Live Activities. For any privacy question, contact us at [privacy@noskystudios.ng](mailto:privacy@noskystudios.ng)."
+     "This Privacy Policy applies to the Anatomy app for iOS and iPadOS, including its widgets and Live Activities. For any privacy question or inquiry, contact us at [privacy@noskystudios.ng](mailto:privacy@noskystudios.ng)."
     ]
    },
    {
     "id": "no-collection",
-    "h": "What we do not collect",
+    "h": "What we do not collect or do",
     "body": [
-     "We want to be specific, because \"we value your privacy\" means little on its own. In Anatomy there is:"
+     "We want to be specific about our privacy commitment. In Anatomy there is:"
     ],
     "list": [
-     "No account and no sign-in. You do not create a profile, and we never ask for your name, email, or phone number to use the app.",
-     "No analytics or usage tracking. Anatomy contains no analytics, crash-reporting, advertising, or attribution software, and no third-party code libraries of any kind. We do not measure how you use the app.",
-     "No advertising identifiers. Anatomy does not request the App Tracking Transparency permission and does not access the device advertising identifier (IDFA).",
-     "No uploading of your audio. Your recordings and imported songs are never uploaded — not to us, and not to anyone else.",
-     "No selling or sharing of data. We do not sell, rent, or share your personal information, because we do not receive it in the first place."
+     "No accounts and no sign-in. You never create a profile, and we never ask for your name, email address, Apple ID, or phone number.",
+     "No analytics or usage tracking. Anatomy contains no third-party analytics SDKs, no session replay, no crash-reporting trackers, and no attribution software. We do not monitor or measure how you use the app.",
+     "No third-party ads and no IDFA. Anatomy shows no third-party advertisements, does not access the device advertising identifier (IDFA), and does not track you across other companies' apps or websites.",
+     "No uploading of your audio. We never upload or transmit your audio files, music recordings, or microphone audio to us or to any third-party storage server.",
+     "No selling or sharing of data. We do not sell, rent, or share your personal information, because we do not collect it in the first place."
     ]
    },
    {
     "id": "on-device",
     "h": "Information stored on your device",
     "body": [
-     "Everything Anatomy keeps is stored locally on your device, in storage private to the app and its widgets. This includes:"
+     "Your music library and audio data are stored locally on your device in storage private to Anatomy and its widgets. This includes:"
     ],
     "list": [
-     "Your song library: each song's title, artist, genre, artwork, identification details (such as its Shazam ID, ISRC code, and Apple Music link), when it was added, and how it was captured (live or imported).",
-     "Audio: your live recordings, which come only from the microphone, and the songs you import.",
-     "Analysis results: key, tempo, loudness, song structure, chords, lyrics, the separated parts of a song (vocals, drums, bass, and so on), and any remixed versions you create.",
-     "Preferences: your settings, where you left off in the player, and, for each Bluetooth or USB audio device you connect, its name and whether you told Anatomy it is headphones or a speaker.",
-     "Lyrics you paste or import from a text file. Anatomy reads your clipboard only when you tap to paste."
+     "Your audio library and metadata: local audio files you import, live recordings captured on-device, and track details such as title, artist, album, genre, and artwork.",
+     "Audio analysis results: key, tempo, loudness, song structure, chords, lyrics, separated audio parts, and any mixes or edits you create.",
+     "Preferences and playback state: your settings, EQ and audio device preferences, and playback position.",
+     "Self-hosted server settings: if you connect a self-hosted music server (such as Navidrome or Jellyfin), the server address and login credentials you enter are stored securely on your device (using iOS/iPadOS Keychain) and are never sent to NoSky Studios.",
+     "Free trial status: to provide our 7-day free trial and prevent trial abuse, your trial start date is stored locally and via iCloud Keychain, and cross-checked with Apple's StoreKit AppTransaction original purchase date."
     ],
     "after": [
-     "This information stays on your device unless you deliberately share it, for example with the share sheet. Anatomy does not use iCloud sync and has no cloud copy of your library. Your recordings and library are included in your normal device backups (such as an encrypted iPhone or iCloud device backup) that you control through Apple, not through us; separated parts and remixes are excluded from those backups and can be recreated."
+     "Your audio files, recordings, and analysis results stay on your device unless you choose to export or share them. Normal Apple device backups (such as encrypted iPhone/iPad backups or iCloud device backups) are controlled by you through Apple, not through us."
     ]
    },
    {
     "id": "on-device-analysis",
-    "h": "Listening and on-device analysis",
+    "h": "On-device playback and audio analysis",
     "body": [
-     "When you listen live, Anatomy uses the microphone to hear the music around you, and saves what it hears (up to six minutes) as a recording on your device. When you import a song, it reads the audio file you chose. In both cases, every part of the analysis — key, tempo, loudness, structure, chords, splitting a song into its parts, and remixing — is computed on your device using models built into the app and into iOS.",
-     "If you ask Anatomy to write out a song's lyrics, it uses Apple's on-device speech recognition. The first time, iOS may need to download Apple's speech language model for that language; this happens only after you agree, and it is a download from Apple, not an upload of your audio.",
-     "Recordings and imported audio never leave your device in playable form."
+     "Audio playback and musical analysis — including key, tempo, loudness, structure, chords, stem separation, and remixing — run 100% locally on your device.",
+     "If you use on-device speech recognition for lyrics, iOS or iPadOS may download Apple's speech language model with your permission; this is a download from Apple, not an upload of your audio. Your audio files and microphone recordings never leave your device in playable form."
     ]
    },
    {
     "id": "network",
     "h": "Network connections and third-party services",
     "body": [
-     "Anatomy's analysis works offline. It makes a small number of network requests, only to power specific features, and never to send us your data. Here is the complete list:"
+     "Anatomy's core playback and analysis work offline. It makes network requests only when you use specific features, and never to send data to NoSky Studios:"
     ],
     "list": [
-     "Song identification (Apple Shazam). To name a song you listen to or import, Anatomy uses Apple's ShazamKit. ShazamKit sends Apple a compact acoustic signature — a fingerprint of the sound, not a recording that can be played back — and Apple returns the song's details. If you choose \"Add to Shazam Library\", the song is saved to your own Shazam library, which Apple keeps.",
-     "Song details (Apple iTunes Search). For a song Anatomy has named, it may look up the song's genre by sending its title and artist, and its album and length by sending its Apple Music ID, to Apple's public iTunes Search service, together with a country code (from the song's Apple Music link or your device's region). No audio is sent.",
-     "Artwork. Cover images for identified songs are downloaded once from Apple's servers and cached on your device.",
-     "Opening a song in another service (song.link). If you choose to open a song in Spotify or YouTube Music, Anatomy sends the song's Apple Music link to song.link (Odesli) to find the same song there. Opening a song in Apple Music, Spotify, or YouTube Music opens that service with the song's title and artist as the search.",
-     "Importing from a link. If you paste a web link to import a song, Anatomy downloads the file directly from that address. Dropbox and Google Drive share links are converted to their direct-download form. Only the link you pasted is contacted.",
-     "Apple services. Purchases go through Apple's App Store, and speech language models for lyrics are downloaded from Apple when you agree."
+     "Self-hosted music servers (Navidrome, Jellyfin, and compatible servers). If you connect your own music server, Anatomy communicates directly with the server address you configure to browse and stream your library. We do not receive your server details or library contents.",
+     "Apple services (App Store, StoreKit 2, Apple Music, ShazamKit, and iTunes Search). Purchases, purchase restoration, trial verification (StoreKit AppTransaction), Apple Music library integration, and optional song identification or metadata lookup are handled by Apple under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). When using ShazamKit to identify a song, only a compact acoustic fingerprint — never playable audio — is sent to Apple.",
+     "Optional external links and imports. If you choose to open a song in another streaming service (via song.link / Odesli) or import a file from a web link you paste, Anatomy contacts only that service or address. See [Odesli's Privacy Policy](https://odesli.co/privacy)."
     ],
     "after": [
-     "These providers receive only the information described above, as the operators of the services Anatomy contacts on your behalf, and their use of it is governed by their own privacy policies: [Apple's Privacy Policy](https://www.apple.com/legal/privacy/) (which covers Shazam and iTunes), [Odesli](https://odesli.co/privacy), and the policy of any website you import from. As with any internet request, these providers may receive your device's IP address and standard request information; we do not receive that information and do not combine it with anything about you.",
-     "Anatomy's analysis works without a connection; offline, songs simply aren't named. You can avoid the other requests by not using the streaming-service or link-import features."
-    ]
-   },
-   {
-    "id": "haptics",
-    "h": "Haptics",
-    "body": [
-     "Anatomy can let you feel music through your iPhone's haptics. For songs that Apple supports, Anatomy passes the song's ISRC (a standard recording code) to Apple's Music Haptics feature on your device. Haptics are generated on your device."
+     "As with any internet connection, third-party services you contact may receive standard network request metadata such as your device's IP address under their own privacy policies. NoSky Studios never receives or sees that information."
     ]
    },
    {
     "id": "purchases",
-    "h": "Purchases and Anatomy Pro",
+    "h": "Free trial, purchases, and Anatomy Pro",
     "body": [
-     "Anatomy is free to download and use. Anatomy Pro — a one-time App Store purchase, not a subscription — unlocks the Studio; the rest of Anatomy is free. There is no trial. All purchases are handled by Apple through the App Store using your Apple Account.",
-     "Payment is processed entirely by Apple. Anatomy never sees or receives your card, bank, or payment details. To manage your purchase, the app receives from Apple only the fact that a valid purchase exists — not your identity or payment information. Purchases, restores, and refunds are governed by Apple's terms and [Apple's Privacy Policy](https://www.apple.com/legal/privacy/)."
+     "New users receive a 7-day full-access free trial with no upfront payment or credit card required. To prevent trial abuse, the trial start date is stored locally and via iCloud Keychain and cross-checked with Apple's StoreKit AppTransaction original purchase date.",
+     "After the 7-day trial ends, you can unlock Anatomy Pro with a single one-time in-app purchase handled through Apple's App Store (StoreKit 2). There are no recurring subscriptions and no third-party ads.",
+     "All payments, billing, purchase restorations, and refunds are processed entirely by Apple under App Store terms and [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). Anatomy never sees or receives your card, bank, or payment details."
     ]
    },
    {
     "id": "permissions",
     "h": "Device permissions we request",
     "body": [
-     "Anatomy asks for a permission only when you use the feature that needs it, and explains why at the moment it asks:"
+     "Anatomy requests a device permission only when you use a feature that needs it:"
     ],
     "list": [
-     "Microphone — only to listen to music live. The audio is analysed on your device; only the acoustic signature described above is sent to Apple's Shazam to name the song.",
-     "Media & Apple Music — only to import songs you have bought or synced to your device. Copy-protected Apple Music streaming songs cannot be imported.",
-     "Speech recognition — only to write out a song's lyrics, on your device.",
-     "Notifications — only to tell you when a song has finished splitting into its parts, or could not be split. These are local notifications generated on your device."
+     "Media & Apple Music — to integrate with your Apple Music library and access compatible audio on your device.",
+     "Local Network — if you connect to a self-hosted music server (such as Navidrome or Jellyfin) on your local network.",
+     "Microphone — only if you use live listening features. Audio is analysed on your device and is never uploaded to us.",
+     "Speech recognition — only if you choose to transcribe lyrics on your device.",
+     "Notifications — only for local on-device notifications (such as when audio processing finishes). Anatomy does not send push notifications."
     ],
     "after": [
-     "To import the sound from a video, Anatomy uses Apple's system video picker, which shows only the item you choose and does not give Anatomy access to your photo library. Anatomy reads which audio output is in use (for example, Bluetooth headphones) to ask whether it is headphones or a speaker; it does not request Bluetooth access.",
-     "Anatomy does not request location, contacts, camera, health, or tracking permissions. You can review or change any permission at any time in the iOS Settings app."
-    ]
-   },
-   {
-    "id": "notifications",
-    "h": "Notifications, widgets, and Live Activities",
-    "body": [
-     "Anatomy's notifications are local notifications, scheduled and delivered on your device. Anatomy does not use push notifications and does not register your device with any messaging server. We cannot send you messages, and we do not know whether or when a notification is shown.",
-     "Anatomy's widgets and Live Activities show information from your library — such as the song you are working with and its progress — on your Home Screen, Lock Screen, and Dynamic Island. The app and its widgets share this data in a private, on-device storage area reserved for the app. It never leaves your device."
+     "Anatomy does not request location, contacts, camera, health, or tracking permissions. You can review or revoke any permission at any time in your iOS or iPadOS Settings."
     ]
    },
    {
     "id": "children",
     "h": "Children's privacy",
     "body": [
-     "Anatomy is a general-audience music app and is not directed to children. We do not knowingly collect personal information from anyone, including children under the age of 13 (or the equivalent minimum age in your country). Because Anatomy has no accounts and collects no personal information, there is no such information for us to hold or delete."
+     "Anatomy is a general-audience music app and is not directed to children under 13 (or the equivalent minimum age in your jurisdiction). We do not knowingly collect personal information from anyone, including children. If you believe a child has sent us personal information (for example, by emailing support), contact [privacy@noskystudios.ng](mailto:privacy@noskystudios.ng) and we will promptly delete it."
     ]
    },
    {
     "id": "security",
     "h": "How your information is protected",
     "body": [
-     "Your Anatomy data is stored on your device and is protected by the security of iOS, including the device passcode, encryption, and app sandboxing that Apple provides.",
-     "Because your data does not sit on our servers, the most important protection is the one you control: keep your device locked with a passcode or biometrics, and keep iOS up to date. No method of storage or transmission is completely secure, but keeping your data on-device removes the large, central target that a cloud database would present."
+     "Your local library, recordings, and self-hosted server credentials are stored on your device and protected by iOS and iPadOS security controls, including app sandboxing, device encryption, and Keychain storage.",
+     "Because we do not collect your data or store it on remote servers, your information stays under your direct control on your device."
     ]
    },
    {
     "id": "retention-deletion",
-    "h": "Keeping and deleting your data",
+    "h": "Data retention and deletion",
     "body": [
-     "You decide how long your data is kept, because you hold it. You can delete any song from your library at any time. In Settings → Storage, \"Clear Parts\" removes separated parts, lyrics, chords, and remixes while keeping your songs, and \"Delete All Songs\" removes your whole library. Deleting the Anatomy app removes its library, recordings, and settings from that device. Copies remain in any device backups you made, and songs you added to your Shazam library stay there until you remove them in Shazam.",
-     "We hold no copy of your data, so there is nothing for you to request from us and nothing for us to delete on your behalf."
+     "You control how long your data is kept because it lives on your device. You can delete individual tracks, clear analysis data, remove self-hosted server connections, or uninstall Anatomy at any time to remove its local data from that device. Note that the trial start date stored in iCloud Keychain may remain to prevent repeat free trials, and Apple retains App Store purchase records under its own policies.",
+     "Because NoSky Studios does not collect or hold your personal data from the app, there is no server-side profile for us to retain. If you have emailed us for support and would like that correspondence deleted, contact [privacy@noskystudios.ng](mailto:privacy@noskystudios.ng) and we will delete it promptly."
     ]
    },
    {
     "id": "your-rights",
-    "h": "Your privacy rights",
+    "h": "Your privacy rights (GDPR, CCPA/CPRA, and NDPA)",
     "body": [
-     "Depending on where you live, data-protection laws — such as the Nigeria Data Protection Act 2023, the EU and UK General Data Protection Regulation (GDPR), and the California Consumer Privacy Act (CCPA/CPRA) — give you rights over your personal information, including the rights to access, correct, delete, and port it, and to object to certain processing.",
-     "Anatomy is designed so that you already have these rights directly: your information is on your device, where you can view, change, share, and delete it yourself, at any time, without asking us. We do not collect, store, sell, or share your personal information, and we do not \"sell\" or \"share\" it for advertising as those terms are defined under the CCPA.",
-     "If you believe we hold personal information about you, or you have a question about your rights, contact us at [privacy@noskystudios.ng](mailto:privacy@noskystudios.ng) and we will respond. You also have the right to lodge a complaint with your local data-protection authority."
+     "Depending on where you live, data-protection laws — including the EU and UK General Data Protection Regulation (GDPR), the California Consumer Privacy Act as amended by the CPRA (CCPA/CPRA), and the Nigeria Data Protection Act 2023 (NDPA) — give you rights over your personal data, including the rights to access, correct, delete, or object to processing.",
+     "Anatomy is designed so that you retain full control directly on your device: we do not collect, store, sell, or share your personal information, and we do not \"sell\" or \"share\" personal information for cross-context behavioral advertising under the CCPA/CPRA.",
+     "If you have any questions about your privacy rights or wish to request deletion of any support correspondence, contact us at [privacy@noskystudios.ng](mailto:privacy@noskystudios.ng). You also have the right to lodge a complaint with your local data-protection authority."
     ]
    },
    {
     "id": "international",
     "h": "International users",
     "body": [
-     "Anatomy is available worldwide, and your data stays on your device wherever you are. When you use an online feature (song identification, song details, artwork, streaming-service links, or link import), the request is handled by that provider, which may process it on servers in another country. Those requests contain only the limited information described in the \"Network connections\" section above."
+     "Anatomy is available worldwide, and your data stays on your device wherever you are. When you use an optional online feature (such as Apple services, song.link, or your own self-hosted server), that request is handled directly by that provider under its own privacy policy."
     ]
    },
    {
     "id": "changes",
     "h": "Changes to this policy",
     "body": [
-     "We may update this Privacy Policy as Anatomy evolves or as the law requires. When we do, we will change the \"Effective\" date at the top of this page and, for significant changes, note them in the app or its release notes. The current version always lives at this address. Continuing to use Anatomy after an update means you accept the revised policy."
+     "We may update this Privacy Policy as Anatomy evolves or as required by law. When we do, we will update the \"Last updated\" date at the top of this page and, for material changes, note them in the app or release notes. Continuing to use Anatomy after an update takes effect means you accept the revised policy."
     ]
    },
    {
     "id": "privacy-contact",
     "h": "Contact us",
     "body": [
-     "For any question about this policy or your privacy, reach us at [privacy@noskystudios.ng](mailto:privacy@noskystudios.ng). For general help with the app, contact [appstore@noskystudios.ng](mailto:appstore@noskystudios.ng).",
+     "For privacy questions, rights requests, or data deletion inquiries, contact us at [privacy@noskystudios.ng](mailto:privacy@noskystudios.ng). For general app support, contact [appstore@noskystudios.ng](mailto:appstore@noskystudios.ng).",
      "NoSky Studios Ltd (RC 7631695), Nigeria."
     ]
    }
   ]
  },
  "terms": {
-  "title": "Terms of Service",
-  "subtitle": "These terms are the agreement between you and NoSky Studios Ltd for using the Anatomy app. Please read them.",
+  "title": "Terms of Use",
+  "subtitle": "These Terms of Use are the agreement between you and NoSky Studios Ltd for using the Anatomy app on iOS and iPadOS. Please read them carefully.",
   "sections": [
    {
     "id": "acceptance",
     "h": "1. Agreement to these terms",
     "body": [
-     "These Terms of Service (\"Terms\") are a legal agreement between you and NoSky Studios Ltd (RC 7631695), a company registered in Nigeria (\"NoSky Studios\", \"we\", \"us\", or \"our\"), governing your use of the Anatomy app, its widgets, and its Live Activities (together, \"Anatomy\" or the \"App\").",
+     "These Terms of Use (\"Terms\") are a legal agreement between you and NoSky Studios Ltd (RC 7631695), a company registered in Nigeria (\"NoSky Studios\", \"we\", \"us\", or \"our\"), governing your use of the Anatomy app for iOS and iPadOS, including its widgets and Live Activities (together, \"Anatomy\" or the \"App\").",
      "By downloading, installing, or using Anatomy, you agree to these Terms and to our [Privacy Policy](privacy.html), which is incorporated here by reference. If you do not agree, please do not use the App."
     ]
    },
@@ -217,86 +198,86 @@
     "id": "eligibility",
     "h": "2. Who may use Anatomy",
     "body": [
-     "You must be old enough to form a binding contract in your country, and at least 13 years old (or the higher minimum age required where you live), to use Anatomy. By using the App you confirm that you meet this requirement and that you will use Anatomy in line with these Terms and applicable law."
+     "You must be old enough to form a binding contract in your country, and at least 13 years old (or the higher minimum age required where you live), to use Anatomy. By using the App you confirm that you meet this requirement and that you will use Anatomy in compliance with these Terms and applicable law."
     ]
    },
    {
     "id": "license",
     "h": "3. Your licence to use the App",
     "body": [
-     "Subject to these Terms, we grant you a personal, limited, non-exclusive, non-transferable, revocable licence to download and use Anatomy on Apple devices that you own or control, for your own personal, non-commercial use, as permitted by the App Store rules.",
-     "You may not copy, modify, distribute, sell, or lease any part of the App; reverse-engineer or attempt to extract its source code or built-in models except to the limited extent the law allows; or remove any proprietary notices. This licence does not transfer any ownership of the App to you."
+     "Subject to these Terms, we grant you a personal, limited, non-exclusive, non-transferable, revocable licence to download and use Anatomy on Apple devices (iPhone and iPad) that you own or control, for your own personal, non-commercial use, as permitted by the Apple App Store rules.",
+     "You may not copy, modify, distribute, sell, or lease any part of the App; reverse-engineer or attempt to extract its source code or built-in models except to the limited extent permitted by law; or remove any proprietary notices. This licence does not transfer any ownership of the App to you."
     ]
    },
    {
     "id": "your-music",
-    "h": "4. Your music and recordings",
+    "h": "4. Your music, libraries, and servers",
     "body": [
-     "Anatomy is a tool for analysing music you are entitled to listen to. The recordings you make, the songs you import, and the results Anatomy produces from them are stored on your device; we do not collect them and claim no ownership of them.",
-     "The songs themselves belong to their artists, labels, and other rights holders. You are responsible for having the right to record, import, and use any audio you bring into Anatomy. Separating a song into its parts, changing its pitch or speed, writing out its lyrics, or remixing it does not give you any rights in that song. Anatomy is for personal study, practice, and enjoyment; you agree not to publish, distribute, sell, or publicly perform anything you create from copyrighted music unless you have the rights holder's permission or the law allows it.",
-     "You are responsible for your own data, including keeping your device secure. We are not responsible for recordings or other data lost because a device is lost, damaged, or reset, or because the App or its content is deleted."
+     "Anatomy is an audiophile music player and audio analysis app that supports local audio files, Apple Music library integration, and self-hosted music servers such as Navidrome and Jellyfin. Your local audio files, recordings, and analysis results remain on your device; we do not upload them to our servers and claim no ownership of them.",
+     "The songs themselves belong to their artists, labels, and other rights holders. You are responsible for ensuring you have the legal right to access, stream, import, record, and analyse any audio you use with Anatomy, including audio from self-hosted servers. Analysing a song, separating parts, adjusting playback, or transcribing lyrics does not grant you any copyright or distribution rights in that music. Anatomy is for personal listening, study, and practice; you agree not to publish, distribute, sell, or publicly perform copyrighted material without the rights holder's permission or lawful exception.",
+     "You are responsible for maintaining backups of your own audio files and keeping your device and self-hosted server credentials secure. We are not responsible for data lost due to device loss, damage, reset, server issues, or app deletion."
     ]
    },
    {
     "id": "acceptable-use",
     "h": "5. Acceptable use",
     "body": [
-     "You agree to use Anatomy only for lawful, personal purposes, and not to misuse it — for example by recording people without the consent the law requires, by using the App to infringe copyright or other rights, by attempting to disrupt or interfere with the App or the third-party services it relies on, or by using it in a way that breaks the law."
+     "You agree to use Anatomy only for lawful, personal purposes and not to misuse the App — including by infringing copyright or other third-party rights, attempting to bypass or abuse the free trial or in-app purchase mechanisms, recording individuals without legally required consent, or interfering with the App or any third-party services it connects to."
     ]
    },
    {
     "id": "purchases",
-    "h": "6. Anatomy Pro and App Store purchases",
+    "h": "6. Free trial, Anatomy Pro, and App Store purchases",
     "body": [
-     "Anatomy is free to download and use. Anatomy Pro is a one-time, non-consumable in-app purchase that unlocks the Studio — separating a song into its parts, key and tempo with chords, EQ, Remix, the song's Overview, and saving to Files. The player, the library, listening to name a song, lyrics, and Auto Mix are free. There is no trial and no subscription: Anatomy Pro is charged to your Apple Account once, when you confirm, and is never renewed. Its price is shown in the App Store and inside the app before you confirm.",
-     "Anatomy Pro is tied to your Apple Account and can be restored on your devices from Settings → Restore Purchase, or with Restore on the purchase screen.",
-     "Purchases, billing, and refunds are handled by Apple under Apple's terms. We do not process payments, do not receive your payment details, and cannot issue refunds directly. Refund requests are made to Apple through the App Store."
+     "7-Day Free Trial: New users receive a 7-day full-access free trial with no upfront payment or credit card required. To prevent trial abuse, your trial start date is stored locally and via iCloud Keychain, and cross-checked with Apple's StoreKit AppTransaction original purchase date. When the 7-day trial ends, you will not be automatically charged.",
+     "Anatomy Pro (One-Time Purchase): After the 7-day free trial ends, you can unlock continued full access with \"Anatomy Pro\", a single one-time, non-consumable in-app purchase handled through Apple's App Store (StoreKit 2). There are no recurring subscriptions and no third-party ads. The purchase price is shown in the App Store and inside the App before you confirm.",
+     "Billing, Restoration, and Refunds: Anatomy Pro is tied to your Apple Account and can be restored on your compatible Apple devices via Restore Purchase in the App. All billing, payment processing, purchase restoration, and refund requests are handled exclusively by Apple under the App Store terms. We do not process payments, do not receive your payment details, and cannot issue refunds directly."
     ]
    },
    {
     "id": "apple",
     "h": "7. Apple App Store terms",
     "body": [
-     "You obtain Anatomy through the Apple App Store, and your use is also subject to Apple's applicable terms, including the standard [Licensed Application End User License Agreement (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). These Terms are between you and NoSky Studios only, not with Apple; Apple is not responsible for the App or its content.",
-     "You agree that Apple, and Apple's subsidiaries, are third-party beneficiaries of these Terms and may enforce them. Apple has no obligation to provide support or maintenance for the App, and any warranty, product-liability, legal, or intellectual-property claim relating to the App is our responsibility and not Apple's, to the extent we are responsible at all under these Terms."
+     "You obtain Anatomy through the Apple App Store, and your use is also subject to Apple's applicable terms, including Apple's standard [Licensed Application End User License Agreement (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). These Terms are between you and NoSky Studios Ltd only, and not with Apple; Apple is not responsible for the App or its content.",
+     "You agree that Apple and Apple's subsidiaries are third-party beneficiaries of these Terms and may enforce them. Apple has no obligation to furnish maintenance or support services for the App. To the extent any warranty, product-liability, legal, or intellectual-property claim relates to the App, it is our responsibility and not Apple's, subject to the limitations in these Terms."
     ]
    },
    {
     "id": "third-party",
     "h": "8. Third-party services and trademarks",
     "body": [
-     "Some features rely on third-party services — for example Apple's Shazam for song identification, Apple's iTunes Search for song details such as genre and album, song.link (Odesli) for finding songs on other services, and any website you import a file from, as described in the Privacy Policy. We do not control these services, and we are not responsible for their availability, accuracy, or content. Your use of them may also be subject to those providers' own terms.",
-     "Apple Music, Shazam, Spotify, and YouTube Music are trademarks of their respective owners. Anatomy links to these services but is not affiliated with, endorsed by, or sponsored by them."
+     "Anatomy integrates with or connects to third-party services — including Apple services (such as Apple Music, App Store / StoreKit 2, ShazamKit, and iTunes Search), self-hosted music servers you choose to connect (such as Navidrome and Jellyfin), and optional external links such as song.link (Odesli). We do not control third-party services or your self-hosted servers and are not responsible for their availability, security, or content.",
+     "Apple, App Store, iOS, iPadOS, Apple Music, Shazam, Navidrome, Jellyfin, Spotify, and YouTube Music are trademarks of their respective owners. Anatomy is not affiliated with, endorsed by, or sponsored by them."
     ]
    },
    {
     "id": "accuracy",
-    "h": "9. Analysis is an estimate",
+    "h": "9. Audio analysis is an estimate",
     "body": [
-     "Song identification, key, tempo, loudness, structure, chords, lyrics, and separated parts are produced automatically and are best-effort estimates. They may be imprecise or wrong, especially for noisy recordings, live performances, or unusual material. Treat them as a guide for your own listening and practice, not as an authoritative transcription."
+     "Audio analysis results — such as key, tempo, loudness, structure, chords, lyrics, song identification, and separated parts — are generated automatically and are best-effort estimates. They may be imprecise, particularly for noisy, live, or unconventional recordings. Treat them as a guide for listening and practice rather than an authoritative transcription."
     ]
    },
    {
     "id": "ip",
     "h": "10. Our intellectual property",
     "body": [
-     "The App itself — including its software, built-in models, design, the \"Anatomy\" and \"NoSky Studios\" names and logos, and other original content we provide — is owned by NoSky Studios Ltd or its licensors and protected by intellectual-property laws. These Terms give you a licence to use the App; they do not give you any right to our brand or materials beyond that.",
-     "The demo song included in the App, \"California Lullabye\" by Josh Woodward, is used under the [Creative Commons Attribution 4.0 licence](https://creativecommons.org/licenses/by/4.0/). The App's song-separation models are based on HTDemucs by Meta, and its time-signature models are built on Beat This! by the Institute of Computational Perception, JKU Linz, both used under the MIT licence; the music those models learned from is credited in the App under Settings → About. Song titles, artwork, and other details shown for identified songs belong to their respective owners."
+     "The App itself — including its software, built-in models, interface design, the \"Anatomy\" and \"NoSky Studios\" names and logos, and other original content we provide — is owned by NoSky Studios Ltd or its licensors and protected by intellectual-property laws. These Terms grant you a licence to use the App and do not grant you any ownership or rights in our brand or materials.",
+     "Where the App includes open-source components or third-party models (such as song-separation models based on HTDemucs by Meta and time-signature models built on Beat This! by the Institute of Computational Perception, JKU Linz, under the MIT licence, or any bundled demo audio under Creative Commons), full credits and licences are provided inside the App under Settings → About. Song titles, artwork, and metadata belong to their respective rights holders."
     ]
    },
    {
     "id": "warranty",
     "h": "11. Disclaimer of warranties",
     "body": [
-     "Anatomy is provided \"as is\" and \"as available\", without warranties of any kind, whether express or implied, including implied warranties of merchantability, fitness for a particular purpose, and non-infringement. We do not warrant that the App will be uninterrupted or error-free, or that any identification, analysis, or other result it produces will be accurate.",
-     "Some jurisdictions do not allow the exclusion of certain warranties, so some of the above may not apply to you; in that case, the excluded warranties are limited to the minimum permitted by law."
+     "Anatomy is provided \"as is\" and \"as available\", without warranties of any kind, whether express or implied, including implied warranties of merchantability, fitness for a particular purpose, and non-infringement. We do not warrant that the App will be uninterrupted or error-free, or that any analysis or playback feature will meet every requirement.",
+     "Some jurisdictions do not allow the exclusion of certain warranties, so some of the above may not apply to you; in that case, excluded warranties are limited to the minimum extent permitted by law."
     ]
    },
    {
     "id": "liability",
     "h": "12. Limitation of liability",
     "body": [
-     "To the fullest extent permitted by law, NoSky Studios and its owners and personnel will not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of data, recordings, profits, or goodwill, arising out of or relating to your use of — or inability to use — Anatomy, even if we have been advised of the possibility of such damages.",
+     "To the fullest extent permitted by law, NoSky Studios Ltd and its owners and personnel will not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of data, audio files, profits, or goodwill, arising out of or relating to your use of — or inability to use — Anatomy, even if advised of the possibility of such damages.",
      "To the fullest extent permitted by law, our total liability for all claims relating to Anatomy will not exceed the greater of the amount you paid us for the App in the 12 months before the claim, or five United States dollars (US$5). Nothing in these Terms limits any liability that cannot be limited under applicable law."
     ]
    },
@@ -304,43 +285,43 @@
     "id": "indemnity",
     "h": "13. Your responsibility",
     "body": [
-     "You agree to be responsible for your use of Anatomy and, to the extent permitted by law, to hold NoSky Studios harmless from claims arising out of your misuse of the App, your use of audio you did not have the right to use, or your breach of these Terms."
+     "You agree to be responsible for your use of Anatomy and, to the extent permitted by law, to hold NoSky Studios Ltd harmless from claims arising out of your misuse of the App, your use of audio or servers you did not have the right to access, or your breach of these Terms."
     ]
    },
    {
     "id": "termination",
     "h": "14. Termination",
     "body": [
-     "You may stop using Anatomy at any time by deleting it from your device. We may suspend or end your licence to use the App if you materially breach these Terms. Sections that by their nature should survive — including ownership, disclaimers, limitation of liability, and governing law — continue to apply after your use ends."
+     "You may stop using Anatomy at any time by deleting it from your device. We may suspend or terminate your licence to use the App if you materially breach these Terms. Sections that by their nature should survive — including ownership, disclaimers, limitation of liability, and governing law — continue to apply after your use ends."
     ]
    },
    {
     "id": "changes-app",
     "h": "15. Changes to the App and these Terms",
     "body": [
-     "We are continually improving Anatomy and may add, change, or remove features over time. We may also update these Terms; when we make significant changes we will update the \"Effective\" date above and, where appropriate, note the change in the App or its release notes. If you keep using Anatomy after the changes take effect, you accept the updated Terms. If you do not agree, please stop using the App."
+     "We are continually improving Anatomy and may add, update, or remove features over time. We may also update these Terms; when we make material changes we will update the \"Last updated\" date at the top of this page and, where appropriate, note the change in the App or its release notes. Continuing to use Anatomy after updated Terms take effect means you accept them. If you do not agree, please stop using the App."
     ]
    },
    {
     "id": "governing-law",
     "h": "16. Governing law and disputes",
     "body": [
-     "These Terms are governed by the laws of the Federal Republic of Nigeria, without regard to its conflict-of-laws rules, and, where they apply to you, by the mandatory consumer-protection laws of your country of residence, which these Terms do not override. Subject to those mandatory laws, you agree that disputes relating to Anatomy or these Terms will be handled by the courts of Nigeria.",
-     "Nothing in this section prevents you from bringing a claim, or seeking the protection of a regulator, in your home country where the law gives you that right."
+     "These Terms are governed by the laws of the Federal Republic of Nigeria, without regard to its conflict-of-laws rules, and, where applicable to you, by the mandatory consumer-protection laws of your country of residence, which these Terms do not override. Subject to those mandatory laws, you agree that disputes relating to Anatomy or these Terms will be handled by the courts of Nigeria.",
+     "Nothing in this section prevents you from bringing a claim, or seeking the protection of a regulator, in your home country where applicable law grants you that right."
     ]
    },
    {
     "id": "general",
     "h": "17. General",
     "body": [
-     "These Terms, together with the Privacy Policy, are the entire agreement between you and NoSky Studios about the App. If any part of these Terms is found unenforceable, the rest remains in effect. Our not enforcing a provision is not a waiver of it. You may not transfer your rights under these Terms without our consent; we may transfer ours in connection with a merger, acquisition, or sale of assets, or by operation of law."
+     "These Terms, together with the [Privacy Policy](privacy.html), form the entire agreement between you and NoSky Studios Ltd regarding the App. If any part of these Terms is found unenforceable, the rest remains in effect. Failure to enforce a provision is not a waiver of it. You may not transfer your rights under these Terms without our consent; we may transfer ours in connection with a merger, acquisition, or sale of assets, or by operation of law."
     ]
    },
    {
     "id": "terms-contact",
     "h": "18. Contact us",
     "body": [
-     "Questions about these Terms? Reach us at [appstore@noskystudios.ng](mailto:appstore@noskystudios.ng), or for privacy matters at [privacy@noskystudios.ng](mailto:privacy@noskystudios.ng).",
+     "Questions about these Terms or need help with Anatomy? Contact us at [appstore@noskystudios.ng](mailto:appstore@noskystudios.ng). For privacy questions or inquiries, reach us at [privacy@noskystudios.ng](mailto:privacy@noskystudios.ng).",
      "NoSky Studios Ltd (RC 7631695), Nigeria."
     ]
    }
